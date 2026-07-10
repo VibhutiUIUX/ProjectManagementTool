@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Dashboard</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+</head>
+
+
+<body>
+
+
+<nav class="navbar">
+
+    <h2>
+        Project Manager
+    </h2>
+
+
+    <button onclick="logout()">
+        Logout
+    </button>
+
+</nav>
+
+
+
+
+<div class="dashboard-container">
+
+
+    <h2 id="welcome">
+        Welcome
+    </h2>
+
+
+
+    <div class="create-box">
+
+
+        <h3>
+            Create New Project
+        </h3>
+
+
+
+        <input 
+        id="title"
+        placeholder="Project title">
+
+
+
+        <textarea
+        id="description"
+        placeholder="Project description">
+        </textarea>
+
+
+
+        <button onclick="createProject()">
+            Create Project
+        </button>
+
+
+    </div>
+
+
+
+
+
+    <h2>
+        My Projects
+    </h2>
+
+
+
+    <div id="projects"
+    class="projects">
+
+    </div>
+
+
+
+</div>
+
+
+
+
+
+<script src="js/dashboard.js"></script>
+
+
+</body>
+
+</html>

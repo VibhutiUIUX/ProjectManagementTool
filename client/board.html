@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Project Board</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+</head>
+
+
+<body>
+
+
+<nav class="navbar">
+
+<h2>
+Project Board
+</h2>
+
+
+<button onclick="goDashboard()">
+Dashboard
+</button>
+
+
+</nav>
+
+
+
+
+<div class="board-container">
+
+
+
+<h2>
+Create Task
+</h2>
+
+
+
+<div class="task-form">
+
+
+<input 
+id="taskTitle"
+placeholder="Task title">
+
+
+
+<textarea
+id="taskDescription"
+placeholder="Task description">
+</textarea>
+
+
+
+<select id="priority">
+
+<option value="Low">
+Low
+</option>
+
+
+<option value="Medium">
+Medium
+</option>
+
+
+<option value="High">
+High
+</option>
+
+
+</select>
+
+
+
+<input 
+type="date"
+id="deadline">
+
+
+
+<button onclick="createTask()">
+
+Add Task
+
+</button>
+
+
+
+</div>
+
+
+
+
+
+
+<div class="board">
+
+
+
+<div class="column">
+
+
+<h3>
+TODO
+</h3>
+
+
+<div id="todo">
+
+</div>
+
+
+</div>
+
+
+
+
+
+
+<div class="column">
+
+
+<h3>
+IN PROGRESS
+</h3>
+
+
+<div id="progress">
+
+</div>
+
+
+</div>
+
+
+
+
+
+
+<div class="column">
+
+
+<h3>
+DONE
+</h3>
+
+
+<div id="done">
+
+</div>
+
+
+</div>
+
+
+
+</div>
+
+
+
+</div>
+
+
+
+
+
+<script src="js/board.js"></script>
+
+
+</body>
+
+</html>

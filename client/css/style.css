@@ -1,0 +1,398 @@
+*{
+
+    box-sizing:border-box;
+
+    font-family:Arial, sans-serif;
+
+}
+
+
+
+body{
+
+    margin:0;
+
+    background:#f4f6f9;
+
+    color:#333;
+
+}
+
+
+
+/* =====================
+AUTH PAGES
+===================== */
+
+
+.container{
+
+    height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+}
+
+
+
+.card{
+
+    background:white;
+
+    width:350px;
+
+    padding:30px;
+
+    border-radius:12px;
+
+    box-shadow:0 5px 15px rgba(0,0,0,0.15);
+
+    text-align:center;
+
+}
+
+
+
+.card h2{
+
+    margin-bottom:25px;
+
+}
+
+
+
+input,
+textarea,
+select{
+
+
+    width:100%;
+
+    padding:12px;
+
+    margin:10px 0;
+
+    border:1px solid #ccc;
+
+    border-radius:6px;
+
+}
+
+
+
+textarea{
+
+    height:100px;
+
+    resize:none;
+
+}
+
+
+
+button{
+
+
+    padding:10px 18px;
+
+    border:none;
+
+    border-radius:6px;
+
+    background:#2563eb;
+
+    color:white;
+
+    cursor:pointer;
+
+    margin:5px;
+
+}
+
+
+
+button:hover{
+
+    opacity:0.85;
+
+}
+
+
+
+a{
+
+    color:#2563eb;
+
+    text-decoration:none;
+
+}
+
+
+
+
+
+/* =====================
+NAVBAR
+===================== */
+
+
+.navbar{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    background:#2563eb;
+
+    color:white;
+
+    padding:15px 30px;
+
+}
+
+
+
+
+
+/* =====================
+DASHBOARD
+===================== */
+
+
+.dashboard-container{
+
+
+    padding:30px;
+
+}
+
+
+
+.create-box{
+
+
+    background:white;
+
+    padding:20px;
+
+    border-radius:10px;
+
+    margin-bottom:30px;
+
+}
+
+
+
+.projects{
+
+
+    display:flex;
+
+    flex-wrap:wrap;
+
+    gap:20px;
+
+}
+
+
+
+
+
+.project-card{
+
+
+    background:white;
+
+    width:300px;
+
+    padding:20px;
+
+    border-radius:10px;
+
+    box-shadow:0 4px 10px rgba(0,0,0,0.1);
+
+
+}
+
+
+
+
+
+.project-card h3{
+
+    color:#2563eb;
+
+}
+
+
+
+
+
+/* =====================
+BOARD
+===================== */
+
+
+.board-container{
+
+
+    padding:25px;
+
+
+}
+
+
+
+
+
+.task-form{
+
+
+    background:white;
+
+    padding:20px;
+
+    border-radius:10px;
+
+    margin-bottom:30px;
+
+
+}
+
+
+
+
+.board{
+
+
+    display:flex;
+
+    gap:20px;
+
+    align-items:flex-start;
+
+
+}
+
+
+
+
+
+.column{
+
+
+    background:#e5e7eb;
+
+    flex:1;
+
+    min-height:400px;
+
+    padding:15px;
+
+    border-radius:10px;
+
+
+}
+
+
+
+.column h3{
+
+
+    text-align:center;
+
+}
+
+
+
+
+
+/* =====================
+TASK CARD
+===================== */
+
+
+.task-card{
+
+
+    background:white;
+
+    padding:15px;
+
+    margin:15px 0;
+
+    border-radius:8px;
+
+    box-shadow:0 3px 8px rgba(0,0,0,0.15);
+
+
+}
+
+
+
+.task-card h4{
+
+    margin-top:0;
+
+    color:#2563eb;
+
+}
+
+
+
+.task-card select{
+
+    width:100%;
+
+}
+
+
+
+
+
+/* =====================
+MOBILE RESPONSIVE
+===================== */
+
+
+@media(max-width:768px){
+
+
+.board{
+
+    flex-direction:column;
+
+}
+
+
+
+.column{
+
+    width:100%;
+
+}
+
+
+
+.projects{
+
+    flex-direction:column;
+
+}
+
+
+
+.project-card{
+
+    width:100%;
+
+}
+
+
+}
